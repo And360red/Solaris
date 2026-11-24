@@ -489,3 +489,16 @@ Packages:
       - 'Theme Options/New: Show collection score and prestige panel (Playnite Achievements)'
       - 'Theme Options/New: Show additional information in achievement list (Playnite Achievements)'
       - 'Theme Options/New: Invert currently playing notification position (UniPlaySong)'
+  - Version: 1.3.10
+    RequiredApiVersion: 2.10.0
+    ReleaseDate: 2026-11-23
+    PackageUrl: https://github.com/And360red/Solaris/releases/download/v1.3.10/Solaris_b6e50d04-24ae-4ecd-bd3a-080367930992_1_3_10.pthm
+    Changelog:
+      - 'Fixed: Intro video starting before the theme finishes loading'
+      - 'Fixed: Screenshot Utilities button activating when launching a game'
+      - 'Fixed: Game title shadow appearing even when the title is disabled on covers'
+      - 'Fixed: Game title alignment on covers'
+      - 'Changed: Game title shadow on covers'
+      - 'Changed: Modifications for Image Rotater add-on compatibility'
+      - 'Theme Options/New: Show on game list covers (Image Rotater)'
+      - 'Updated: Brazilian Portuguese and Spanish localizations'
